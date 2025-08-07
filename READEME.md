@@ -1,0 +1,24 @@
+# Mini-RAG
+
+This is a mini RAG application:
+
+## Requirements
+
+- Python 3.8 or later
+
+## Installation
+
+1) Download and install miniconda from https://docs.conda.io/en/latest/miniconda.html
+
+2) Create a conda environment:
+
+```bash
+conda create -n mini-rag python=3.8
+```
+
+3) Activate the conda environment:
+
+```bash
+conda activate mini-rag
+```
+
